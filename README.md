@@ -1,3 +1,21 @@
+# DOKUMEN PENGUMPULAN VIDEO TUTORIAL KOMPREHENSIF
+
+## Identitas Mahasiswa
+
+- **Nama:** Annisa Nurjannah
+- **NIM:** 2371020056
+- **Kelas:** 7A
+
+## Tautan Pengumpulan
+
+**1. Repositori GitHub**
+
+[https://github.com/saanisaaaa/-Stockify](https://github.com/saanisaaaa/-Stockify)
+
+**2. Video Tutorial Google Drive**
+
+[https://drive.google.com/drive/folders/1f5sMFNRdpISVYWnCaxnic8Znx_9temAl](https://drive.google.com/drive/folders/1f5sMFNRdpISVYWnCaxnic8Znx_9temAl)
+
 # Stockify – Sistem Informasi Manajemen Stok Barang
 
 Stockify merupakan aplikasi berbasis web yang dikembangkan untuk membantu pengelolaan data produk dan stok barang secara lebih terstruktur. Aplikasi ini dibangun menggunakan Django dan menyediakan fitur pengelolaan produk serta REST API untuk mengakses data produk.
